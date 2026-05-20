@@ -1,0 +1,21 @@
+version: 2
+
+models:
+  - name: customer
+    columns:
+      - name: user_id
+        data_tests:
+          - unique
+          - not_null
+  - name: stg_dim
+    columns: 
+      - name: user_id
+        data_tests:
+          - unique
+          - not_null
+  - name: stg_customers
+    columns: 
+      - name: user_id
+        data_tests:
+          - not_null
+        

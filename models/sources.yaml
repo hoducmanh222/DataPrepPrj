@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: jaffle_shop
+    database: banded-nimbus-470215-n8
+    schema: jaffle_shop
+    tables:
+      - name: Event
+      - name: dim
